@@ -8,7 +8,7 @@ transformers==5.22.2
 peft==0.21.2
 datasets==5.2.0
 accelerate==1.15.0
-torch==2.10.0
+torch==2.13.0
 # trl needs these but does not install them by default: requests (imported by
 # GRPOTrainer; transformers 5 no longer pulls it in) and jmespath (required by
 # GRPOTrainer(tools=...) to parse tool calls).
