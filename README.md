@@ -122,6 +122,18 @@ workloads, review the following with your security team.
   (prefixes `supportdesk-grpo-seq/` and `pytorch-training-<timestamp>/` in the
   default bucket), and stop or delete your JupyterLab space.
 
+## Project Contributors
+
+- Samantha Stuart, Data Scientist
+- Dr. Dilshad Raihan Akkam Veettil, Sr. Data Scientist
+- Linda Wang, Associate AI/ML Delivery Consultant
+- Andrei Ivanovic, Data Scientist
+- Ankit Goyal, Applied Scientist
+- Dr. Jayeeta Ghosh, Sr. Data Scientist
+- Maria Masood, AI/ML Delivery Consultant
+- Nick Biso, Sr. Machine Learning Engineer
+- Raju Patil, Sr. Data Scientist
+
 ## Security
 
 This is sample code, for non-production usage. See
