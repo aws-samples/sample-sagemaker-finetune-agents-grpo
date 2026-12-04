@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+build.log
+.venv/
+
+# Regenerated locally -- anchored with a leading slash so these match ONLY at
+# the repo root. Unanchored ("data/") matches at any depth, which silently
+# excluded artifacts/results/ -- the pre-baked reference numbers notebook 04
+# reads from. Keep the slashes.
+# (git has no inline comments -- patterns must stand alone)
+# /output/  adapters + log_history.json from a training run
+# /results/ per-run eval JSON written by train/eval_agent_sequential.py
+# /data/    train/eval split built from Bitext (CDLA-Sharing-1.0), so it is
+#           not redistributed; notebook 01 / src.dataset_builder rebuild the
+#           identical split (fixed seed).
+/output/
+/results/
+/data/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Local scratch
+.versions/

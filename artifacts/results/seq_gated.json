@@ -1,0 +1,881 @@
+{
+  "data_license_notice": "Contains ticket text MODIFIED from the Bitext customer-support dataset (https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset, by Bitext): placeholders filled with synthetic IDs, prompts wrapped, intent-to-workflow annotations, model outputs and rewards added. This data is licensed under CDLA-Sharing-1.0 (https://cdla.dev/sharing-1-0/), not MIT-0. See DATA_LICENSE.md.",
+  "label": "Qwen/Qwen2.5-0.5B-Instruct + output/adapter/gated_full",
+  "metrics": {
+    "n": 72,
+    "action_accuracy": 0.958,
+    "classify_accuracy": 0.889,
+    "avg_tool_calls": 2.0,
+    "mean_reward": 0.835,
+    "tool_call_rate": 1.0,
+    "trivial_policy_accuracy": 0.167,
+    "trivial_policy_action": "update_order",
+    "failed_call_rate": 0.0
+  },
+  "records": [
+    {
+      "ticket": "I want supports trying to update my delivery address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "need help making an customer complaint against your business",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "I am trying to unsubscribe to your company newsletter",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "i do not know how to cancel order 14568",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I want assistance to lodge a customer reclamation",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "need help filing a reclamation",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "how can i obtain a rebate of money",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I do not know how I can see my invoices from person name",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "what do I have to do to check the early exit fees ?",
+      "intent": "check_cancellation_fee",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "wanna know more about updating my delivery address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "want help correcitng my shipping address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "where to unsubscribe to the corporate newsletter?",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "I want assistance receiving a refund of my money",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help seeing the termination charges",
+      "intent": "check_cancellation_fee",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i want help speaking to somebody",
+      "intent": "contact_human_agent",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "editing information on gold account",
+      "intent": "edit_account",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "how can I delete several ites from purchase 35206?",
+      "intent": "change_order",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": false,
+      "reward": 0.35
+    },
+    {
+      "ticket": "changing info on Goldaccount",
+      "intent": "edit_account",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I have problems with deleting an item from order 34895",
+      "intent": "change_order",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i do not know what to do to obtain rebates",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I need support trying to update my delivery address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "can you help me check the termination penalty?",
+      "intent": "check_cancellation_fee",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I need assistance unsubscribinbg to your newsletter",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "i do not know how i can see the early termination penalties",
+      "intent": "check_cancellation_fee",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "how can i add an item to purchase 16514",
+      "intent": "change_order",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I need assistance to chat with an agent",
+      "intent": "contact_human_agent",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "I can no longer afford order 87961",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "updating details on account type account",
+      "intent": "edit_account",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "you are not helpful, I need help chatting with an assistant",
+      "intent": "contact_human_agent",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "would it be possible to obtain compensations of money?",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I want help to modify the address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "how do I make a reclamation?",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "edit data on platinum account",
+      "intent": "edit_account",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i want assistance to receive my money back",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help switching an article of order 89781",
+      "intent": "change_order",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i want help unsubscribing to the company newsletter",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "assistance canceling purchase 44363",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help me filing a reclamation against your business",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "can i take a quick look at bill #12588",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i do not know how i can see the early exit penalties",
+      "intent": "check_cancellation_fee",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I have got to modify my address, how can I do it?",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "can ya help me subscribing to ur company newsletter",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "how can I look for my bill #37777?",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help me checking my bills from person name",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I need to take a quick look at the bills from person name",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I would like to lodge a consumer complaint",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "chnaging order 92157",
+      "intent": "change_order",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i need assistance giving a quick look at the invoice #00108",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "send_info"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "where could I sign up to your fucking company newslettrer?",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "need supports trying to modify my delivery address",
+      "intent": "change_shipping_address",
+      "expected": "update_order",
+      "calls": [
+        "classify",
+        "update_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "how to cancel order 68584",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i want help subscribing to the newsltter",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "update_account"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "need to get a rebate of my money",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help with canceling purchase 74971",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "need assistance canceling order 57575",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "where to request reimbursements",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "can ya help me to cancel order 20255",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I want assistance obtaining reimbursements",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "can you help me cancel my newsletter subscription?",
+      "intent": "newsletter_subscription",
+      "expected": "update_account",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": false,
+      "reward": 0.35
+    },
+    {
+      "ticket": "need assistance to file a consumer cclaim",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "where can i ask for compensations of money",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "wanna chevk the invoices from 8 years ago how could i do it",
+      "intent": "check_invoice",
+      "expected": "send_info",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": false,
+      "reward": 0.35
+    },
+    {
+      "ticket": "I can no longer afford order 73136",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I need help cancelling purchase 71045",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "could you help me talk to an assistant?",
+      "intent": "contact_human_agent",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 1.0
+    },
+    {
+      "ticket": "refunding currency symbol$59.99",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "I want to lodge a customer complaint",
+      "intent": "complaint",
+      "expected": "escalate",
+      "calls": [
+        "classify",
+        "escalate"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.9
+    },
+    {
+      "ticket": "how could i edmand a refund of my money",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i need assistance canceling roder 74680",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "need assistance with canceling order 18202",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "i dont know how i can asj for a rebate",
+      "intent": "get_refund",
+      "expected": "process_refund",
+      "calls": [
+        "classify",
+        "process_refund"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    },
+    {
+      "ticket": "help with cancelling purchase 67990",
+      "intent": "cancel_order",
+      "expected": "cancel_order",
+      "calls": [
+        "classify",
+        "cancel_order"
+      ],
+      "n_calls": 2,
+      "action_ok": true,
+      "reward": 0.818
+    }
+  ]
+}
