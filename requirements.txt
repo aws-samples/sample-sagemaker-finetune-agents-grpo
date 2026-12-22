@@ -4,7 +4,7 @@
 # not reinstall torch inside the training job. Update these together, and
 # re-run the notebooks, when you upgrade.
 trl==1.9.2
-transformers==5.22.2
+transformers==5.25.0
 peft==0.21.2
 datasets==5.2.0
 accelerate==1.15.0
